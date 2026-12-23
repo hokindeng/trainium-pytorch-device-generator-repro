@@ -1,0 +1,9 @@
+$ python run.py
+torch 2.14.0+cpu, torch-neuronx 2.14.3.1.5+b3b0a82, neuronx-cc 2.29.40821.0+49bd17bc, Python 3.12.3
+torch.Generator(device='neuron'): created
+randn: RuntimeError: Expected a 'cpu' device type for generator but found 'neuron'
+rand: RuntimeError: Expected a 'cpu' device type for generator but found 'neuron'
+randperm: RuntimeError: Expected a 'cpu' generator device but found 'neuron'
+randint: RuntimeError: Expected a 'cpu' device type for generator but found 'neuron'
+normal_: RuntimeError: Expected a 'cpu' device type for generator but found 'neuron'
+RESULT: BUG REPRODUCED (5 call(s) raised)
